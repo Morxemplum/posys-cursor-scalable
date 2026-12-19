@@ -15,7 +15,8 @@ CURSOR_SIZE=24
 # ensure the cursor size is consistent.
 TAIL_CURSORS=("alias" "context-menu" "copy" "help" "no-drop" "progress")
 TAIL_ICON_SIZE=32
-SCALES="75 100 125 150 175"
+# 84 -> 24*84/100 = 20px (floored), so KDE offers size 20.
+SCALES="75 84 100 125 150 175"
 
 VAR_DIR="$THEMES_DIR/${THEMES[$THEME]}"
 CURSOR_DIR="$VAR_DIR/cursors_scalable"
